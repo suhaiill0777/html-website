@@ -48,7 +48,7 @@ body {
 }
 .hero {
   height: 500px;
-  background :url("conference.jpg") center center/cover;
+  background :url("assets/conference.jpg") center center/cover;
   position: relative;
 }
 .overlay {
